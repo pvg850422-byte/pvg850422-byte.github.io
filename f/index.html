@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Gluko</title>
+<title>Gluora DiaTrack</title>
 <style>
   body { margin: 0; font-family: system-ui, sans-serif; background: #101214; color: #e8eaed; display: flex; min-height: 100vh; align-items: center; justify-content: center; }
   main { max-width: 420px; padding: 28px; text-align: center; }
@@ -16,7 +16,7 @@
 </head>
 <body>
 <main>
-  <h1>Gluko</h1>
+  <h1>Gluora</h1>
   <p class="who" id="who"></p>
   <p id="text"></p>
   <a class="btn" id="open" href="#"></a>
@@ -28,10 +28,10 @@
   var name = new URLSearchParams(code).get("n") || "";
   var L = (navigator.language || "en").slice(0, 2);
   var T = {
-    hu: ["követése", "Ha a Gluko telepítve van, a gomb megnyitja, és a követés elindul.", "Megnyitás a Gluko-ban", "Ha nincs telepítve: kérd el az appot attól, aki a linket küldte, majd koppints újra a linkre."],
-    en: ["follow", "If Gluko is installed, the button opens it and following starts.", "Open in Gluko", "Not installed? Ask the person who sent the link for the app, then tap the link again."],
-    de: ["folgen", "Wenn Gluko installiert ist, öffnet der Knopf die App und das Folgen beginnt.", "In Gluko öffnen", "Nicht installiert? Bitte die Person, die den Link geschickt hat, um die App und tippe dann erneut auf den Link."],
-    cs: ["sledování", "Pokud je Gluko nainstalované, tlačítko ho otevře a sledování začne.", "Otevřít v Gluko", "Není nainstalované? Požádej o aplikaci toho, kdo ti poslal odkaz, a pak na odkaz klepni znovu."]
+    hu: ["követése", "Ha a Gluora telepítve van, a gomb megnyitja, és a követés elindul.", "Megnyitás a Gluorában", "Ha nincs telepítve: kérd el az appot attól, aki a linket küldte, majd koppints újra a linkre."],
+    en: ["follow", "If Gluora is installed, the button opens it and following starts.", "Open in Gluora", "Not installed? Ask the person who sent the link for the app, then tap the link again."],
+    de: ["folgen", "Wenn Gluora installiert ist, öffnet der Knopf die App und das Folgen beginnt.", "In Gluora öffnen", "Nicht installiert? Bitte die Person, die den Link geschickt hat, um die App und tippe dann erneut auf den Link."],
+    cs: ["sledování", "Pokud je Gluora nainstalované, tlačítko ho otevře a sledování začne.", "Otevřít v Gluora", "Není nainstalované? Požádej o aplikaci toho, kdo ti poslal odkaz, a pak na odkaz klepni znovu."]
   };
   T = T[L] || T.en;
   document.getElementById("who").textContent = name ? name + " – " + T[0] : "";
