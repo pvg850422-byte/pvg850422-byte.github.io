@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "hu.gluko.teszt",
+    "sha256_cert_fingerprints": ["62:1E:CF:20:84:A0:52:C3:DB:13:55:AC:78:C4:F1:A7:C0:B2:7F:19:76:2C:62:1C:34:54:9D:31:B6:72:04:3C"]
+  }
+}]
